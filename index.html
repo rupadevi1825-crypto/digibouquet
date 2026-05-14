@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DigiBouquet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PAGE 1: Welcome Screen -->
+  <section id="page1" class="page active">
+    <div class="logo-flower">🌸</div>
+    <h1 class="logo">Digibouquet</h1>
+    <p class="subtitle">BEAUTIFUL FLOWERS DELIVERED DIGITALLY</p>
+
+    <button class="btn black" onclick="showPage(2)">BUILD A BOUQUET</button>
+    <button class="btn white">SEND IN BLACK AND WHITE</button>
+    <p class="view-samples">VIEW SAMPLES</p>
+  </section>
+
+  <!-- PAGE 2: Flower Selection -->
+  <section id="page2" class="page">
+    <h2 class="small-logo">Digibouquet</h2>
+    <p class="pick-text">PICK 3 TO 10 BLOOMS</p>
+
+    <div class="flower-grid">
+      <span class="flower" onclick="toggleFlower(this)">🌸</span>
+      <span class="flower" onclick="toggleFlower(this)">🌹</span>
+      <span class="flower" onclick="toggleFlower(this)">🌻</span>
+      <span class="flower" onclick="toggleFlower(this)">🌷</span>
+      <span class="flower" onclick="toggleFlower(this)">🌺</span>
+      <span class="flower" onclick="toggleFlower(this)">🌼</span>
+      <span class="flower" onclick="toggleFlower(this)">🪷</span>
+      <span class="flower" onclick="toggleFlower(this)">💮</span>
+      <span class="flower" onclick="toggleFlower(this)">🏵️</span>
+      <span class="flower" onclick="toggleFlower(this)">🌿</span>
+    </div>
+
+    <button class="btn black" onclick="goToBouquet()">NEXT</button>
+  </section>
+
+  <!-- PAGE 3: Bouquet Preview -->
+  <section id="page3" class="page">
+    <button class="btn black">TRY A NEW ARRANGEMENT</button>
+    <button class="btn white">CHANGE GREENERY</button>
+
+    <div id="bouquetPreview" class="bouquet-container"></div>
+
+    <button class="btn black" onclick="showPage(4)">NEXT</button>
+  </section>
+
+  <!-- PAGE 4: Write Card -->
+  <section id="page4" class="page">
+    <h3 class="card-title">WRITE THE CARD</h3>
+
+    <div class="card-layout">
+      <div class="side-flowers">🌼 🌷 🌸</div>
+
+      <textarea
+        id="cardMessage"
+        placeholder="Dear Beloved,
+
+I have in mind to tell you...
+
+Sincerely,"
+      ></textarea>
+
+      <div class="side-flowers">🌹 🌻 🌸</div>
+    </div>
+
+    <button class="btn white" onclick="showPage(3)">BACK</button>
+    <button class="btn black" onclick="showFinal()">NEXT</button>
+  </section>
+
+  <!-- PAGE 5: Final Bouquet -->
+  <section id="page5" class="page">
+    <div id="finalBouquet" class="bouquet-container"></div>
+
+    <div id="finalCard" class="final-card"></div>
+
+    <button class="btn white" onclick="copyLink()">COPY LINK</button>
+    <button class="btn black" onclick="shareBouquet()">SHARE</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

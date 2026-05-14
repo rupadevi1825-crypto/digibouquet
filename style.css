@@ -1,0 +1,194 @@
+/* style.css */
+
+body {
+  margin: 0;
+  background: #f7f5ee;
+  font-family: Georgia, serif;
+  text-align: center;
+  color: #111;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.page.active {
+  display: block;
+}
+
+/* Logo */
+.logo-flower {
+  font-size: 42px;
+  margin-top: 30px;
+}
+
+.logo {
+  font-family: "Brush Script MT", cursive;
+  font-size: 78px;
+  margin: 0;
+  font-weight: normal;
+}
+
+.small-logo {
+  font-family: "Brush Script MT", cursive;
+  font-size: 42px;
+  margin-bottom: 5px;
+}
+
+/* Text */
+.subtitle,
+.pick-text,
+.card-title,
+.view-samples {
+  letter-spacing: 2px;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  margin: 6px;
+  padding: 8px 18px;
+  font-size: 11px;
+  letter-spacing: 1px;
+  border: 1px solid #000;
+  cursor: pointer;
+  background: transparent;
+  font-family: Georgia, serif;
+}
+
+.black {
+  background: #000;
+  color: #fff;
+}
+
+.white {
+  background: #fff;
+  color: #000;
+}
+
+/* Flower Selection */
+.flower-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+.flower {
+  font-size: 56px;
+  cursor: pointer;
+  transition: 0.3s;
+  user-select: none;
+}
+
+.flower:hover {
+  transform: scale(1.15);
+}
+
+.flower.selected {
+  transform: scale(1.2);
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+
+/* Bouquet */
+.bouquet-container {
+  position: relative;
+  width: 320px;
+  height: 420px;
+  margin: 30px auto;
+}
+
+.stem {
+  position: absolute;
+  width: 3px;
+  height: 180px;
+  background: #2d7a46;
+  left: 50%;
+  bottom: 55px;
+  transform-origin: bottom center;
+  z-index: 1;
+}
+
+.bouquet-flower {
+  position: absolute;
+  font-size: 58px;
+  z-index: 2;
+}
+
+.ribbon {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 42px;
+  z-index: 3;
+}
+
+/* Card Page */
+.card-title {
+  margin-bottom: 20px;
+}
+
+.card-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin: 30px 0;
+}
+
+.side-flowers {
+  font-size: 50px;
+  width: 120px;
+}
+
+textarea {
+  width: 260px;
+  height: 220px;
+  border: 1px solid #666;
+  background: #fff;
+  padding: 15px;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  resize: none;
+  outline: none;
+}
+
+/* Final Card */
+.final-card {
+  width: 280px;
+  margin: 20px auto;
+  background: #fff;
+  border: 1px solid #777;
+  padding: 15px;
+  white-space: pre-wrap;
+  font-size: 14px;
+  transform: rotate(-2deg);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .logo {
+    font-size: 58px;
+  }
+
+  .flower {
+    font-size: 46px;
+  }
+
+  .card-layout {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .side-flowers {
+    width: auto;
+  }
+}
